@@ -1,0 +1,1 @@
+// Placeholder for Playwright test files. Actual tests will be generated after test plan creation.
